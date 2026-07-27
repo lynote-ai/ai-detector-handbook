@@ -1,0 +1,4 @@
+# Part II: Best AI Detector Practices Guide
+The right AI detector depends on what you are trying to protect\. A teacher needs explainability and student due process\. A publisher needs scale, plagiarism checks, and writer accountability\. A student needs a quick way to understand why a draft may look AI\-like\. A developer needs an API with predictable limits\. The best tool is the one whose failure modes you understand\.
+
+While writing this chapter, we find an ironic fact: the same piece of text \(50% human‑written \+ 50% AI‑generated\) produced quite different detection results across various tools\. Relatively more accurate ones were Lynote, GPTZero, and QuillBot\. In contrast, many products with large user bases perform not good instead\. Therefore, we advise users to interpret detection results with caution throughout this chapter\.
